@@ -1,0 +1,64 @@
+*{
+    /*universal selector*/
+    margin:0;
+    padding:0;
+    box-sizing:border-box;/*box-sizing antha box kulla tha 
+    width aa consider pannum*/
+}
+
+#form-validate{
+    /*outer of the form aa style panna*/
+    border: 1px solid rgb(59, 54, 54);/*border 100% width*/
+    width:30vw;
+    min-width:300px;/*page slit panni use panna help pannum*/
+    height:60vh;
+    box-shadow:2px 2px 5px pink;
+    margin:auto;/*page center la varum*/
+
+    /*form kulla irruka items a style panna*/
+     display:grid;/*ulla irruka items like username,password, ellaam
+    even gap la split aagi irrukum*/
+    padding:20px;/*items like name ,email ellam side la irrunthu  move 
+    aagi irrukum*/
+
+}
+#form-validate .form-group{
+    display:flex;/*input box aa row manner la konduvarum*/
+    flex-direction: column;
+}
+#form-validate  .form-group input{
+    /*iput na type panndra box*/
+    height:30px;
+    border-radius: 5px;
+    border:none;
+    outline:none;
+    border-bottom: 1px solid grey;
+    font-size: 18px;
+    padding: 5px;
+}
+#form-validate button{
+    height:35px;/*button height*/
+    background-color: rgb(40, 40, 101);
+    color:aliceblue;
+    border-radius: 5px;/*border oda thickness*/
+    font-size: 20px;
+}
+#form-validate label{/* lable etha mean pannuthu na username,email,password 
+    ithulaam mean pannuthu*/
+    font-size: 20px;
+    color:rgb(40, 40, 101);/*text color*/
+    margin-bottom: 5px;/*username oda input box keela 5px gap varum */
+}
+#form-validate .form-group span{
+    color:red;
+    margin-top: 5px;/*username input box keela 5px gap la show*/
+
+}
+h1{
+    text-align: center;/*text center*/ 
+    color:rgb(40, 40, 101);/*text color*/
+}
+body{
+    margin-top:100px;/*page to la irrunthu down varum*/
+
+}
